@@ -7,7 +7,7 @@ Development remote MCP endpoint deployed from this directory on Vercel.
 - MCP Streamable HTTP: /api/mcp
 - Health: /api/health
 - Vercel project: macha-remote-mcp
-- Function region: Dubai (dxb1)
+- Function region: Mumbai (bom1), selected because dxb1 was unavailable for this deployment
 - Maximum request duration: 300 seconds
 
 ## Development security model
