@@ -5,7 +5,7 @@ import { createMcpHandler } from "mcp-handler";
 import { z } from "zod";
 
 export const runtime = "nodejs";
-export const maxDuration = 60;
+export const maxDuration = 300;
 
 const localExecutionConfigured = () =>
   Boolean(
