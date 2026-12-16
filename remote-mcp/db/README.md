@@ -1,0 +1,1 @@
+Runtime data lives in the private ShubhamPandey347/Insomniac_Hub repository, branch macha-memory-db, under macha-memory/. This Vercel application is a stateless MCP proxy; it does not store receipts in Vercel Blob or a SQL database. The authorized local bridge is the sole Git writer.
