@@ -50,7 +50,7 @@ if ($funnelExit -ne 0) {
 $statusOutput = & tailscale funnel status 2>&1
 $statusOutput | Out-Host
 $allOutput = ($funnelOutput -join [Environment]::NewLine) + [Environment]::NewLine + ($statusOutput -join [Environment]::NewLine)
-$urlMatch = [regex]::Match($allOutput, 'https://[a-zA-Z0-9-]+\.ts\.net')
+$urlMatch = [regex]::Match($allOutput, 'https://[a-zA-Z0-9.-]+\.ts\.net')
 if (-not $urlMatch.Success) {
     throw "Funnel did not return a stable *.ts.net URL. Inspect 'tailscale funnel status' and rerun."
 }
